@@ -1,0 +1,6 @@
+{
+  "name": "PDF Master - Scan & Compress",
+  "description": "All-in-one on-device PDF toolkit to scan documents, convert images to PDF, compress, merge, split, organize pages, sign, watermark, convert to images, and read PDFs privately.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
